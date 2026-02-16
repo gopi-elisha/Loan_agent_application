@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Application</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Loan Application</h1>
+        <nav class="nav">
+            <button id="app">Application</button>
+            <button id="emi_page">EMI calc</button>
+            <button id="db">Dashboard</button>
+            <button id="logout">Logout</button>
+        </nav>
+    </header>
+    <div class="login_page">
+        <div class="login_box">
+            <center>
+                <h2>LOGIN</h2>
+                <label>USER NAME :</label>
+                <input type="text" id="user">
+                <br>
+                <label>PASSWORD :</label>
+                <input type="password" id="pass">
+                <br>
+                <button type="button" id="login">Login</button>
+            </center>
+        </div>
+    </div>
+    <div class="Application">
+        <div class="container">
+            <form id="loan-form">
+                <label>Name:</label>
+                <br>
+                <input type="text" id="name" class="input">
+                <span id="name-error" class="error-message">Invalid Name</span>
+                <br>
+                <label>Email:</label>
+                <br>
+                <input type="email" id="email" class="input">
+                <span id="email-error" class="error-message">Invalid Email</span>
+                <br>
+                <label>Phone:</label>
+                <br>
+                <input type="tel" id="phone" class="input">
+                <span id="phone-error" class="error-message">Invalid Phone</span>
+                <br>
+                <label>Loan Amount:</label>
+                <br>
+                <input type="number" id="amount" class="input">
+                <span id="amount-error" class="error-message">Invalid Amount</span>
+                <br>
+                <label>Loan Tenure (Months):</label>
+                <br>
+                <input type="number" id="tenure" class="input">
+                <span id="tenure-error" class="error-message">Invalid Tenure</span>
+                <br>
+                <label>Monthly Income:</label>
+                <br>
+                <input type="number" id="income" class="input">
+                <span id="income-error" class="error-message">Invalid Income</span>
+                <br>
+                <label>Address:</label>
+                <br>
+                <textarea id="address" class="input"></textarea>
+                <span id="address-error" class="error-message">Address is required</span>
+                <br>
+                <button type="button" id="submit">Submit Application</button>
+            </form>
+        </div>
+    </div>
+    <div class="EMI">
+        <div class="container2">
+            <form>
+                <label>Loan Amount:</label>
+                <br>
+                <input id="emi_amount" class="input">
+                <br>
+                <label>Loan Tenure:</label>
+                <br>
+                <input id="emi_tenure" class="input">
+                <br>
+                <label>Interest Rate:</label>
+                <br>
+                <input id="emi_rate" class="input">
+                <br>
+                <button type="button" id="calculate">Calculate</button>
+            </form>
+            <div class="result">
+                <div id="emi_result">EMI</div>
+                <div id="totalPayment">TotalPayment</div>
+                <div id="totalInterest">TotalInterest</div>
+            </div>
+        </div>
+    </div>
+    <div class="Dashboard">
+        <div class="table">
+            <center>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Loan Amount</th>
+                            <th>Loan Tenure</th>
+                            <th>Monthly Income</th>
+                            <th>Address</th>
+                            <th>Application Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="loan-table-body">
+                    </tbody>
+                </table>
+            </center>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

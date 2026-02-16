@@ -1,0 +1,181 @@
+.container {
+    display: none;
+    width: 850px;
+    height: 480px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 20%;
+    margin-top: 40px;
+
+}
+
+#submit {
+    margin-left: 300px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+
+
+.EMI {
+    display: none;
+}
+
+.container2 {
+    width: 800px;
+    height: 425px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 20%;
+    margin-top: 40px;
+}
+
+.nav {
+    display: none;
+}
+
+.login_page {
+    display: block;
+}
+
+.login_box {
+    width: 400px;
+    height: 300px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 460px;
+    margin-top: 40px;
+}
+
+.login_box input {
+    width: 250px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-bottom: 6px;
+}
+
+.result {
+    width: 760px;
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+.container2 #emi_result,
+.container2 #totalPayment,
+.container2 #totalInterest {
+    width: 200px;
+    height: 100px;
+    float: left;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 25px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.Dashboard {
+    display: none;
+}
+
+nav button {
+    color: white;
+    border: 1px solid white;
+    background-color: black;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+header {
+    height: 150px;
+    color: antiquewhite;
+    background-color: black;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    padding: 10px;
+    border: 1px solid white;
+    color: white;
+}
+
+
+label {
+
+    margin-left: 10px;
+
+}
+
+.input {
+    width: 80%;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-bottom: 6px;
+}
+
+form {
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th,
+table td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+#app:hover {
+    background-color: white;
+    color: black;
+}
+
+#emi_page:hover {
+    background-color: white;
+    color: black;
+}
+
+#db:hover {
+    background-color: white;
+    color: black;
+}
+
+#logout:hover {
+    background-color: white;
+    color: black;
+}
+
+.error-message {
+    color: red;
+    font-size: 12px;
+    margin-left: 10px;
+    display: none;
+}
+
+.input.invalid {
+    border: 1px solid red;
+}
